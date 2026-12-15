@@ -1,0 +1,9 @@
+Package: com.iosrxwy.telegramnoforceupdate
+Name: Telegram No Force Update
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Blocks Telegram's forced update check at its root (help.getAppUpdate -> help.noAppUpdate) so older versions keep working.
+Maintainer: iosrxwy
+Author: iosrxwy (iOS宝藏)
+Section: Tweaks
+Depends: mobilesubstrate
