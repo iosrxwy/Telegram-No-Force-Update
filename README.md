@@ -88,8 +88,8 @@ chmod +x build.sh
 
 产物在 `packages/`：
 
-- `*_iphoneos-arm.deb`：rootful，安装到 `/Library/MobileSubstrate/DynamicLibraries/`；
-- `*_iphoneos-arm64.deb`：rootless，安装到 `/var/jb/Library/MobileSubstrate/DynamicLibraries/`。
+- `屏蔽TG强制更新_<版本>_有根.deb`：rootful，安装到 `/Library/MobileSubstrate/DynamicLibraries/`；
+- `屏蔽TG强制更新_<版本>_无根.deb`：rootless，安装到 `/var/jb/Library/MobileSubstrate/DynamicLibraries/`。
 
 dylib 含 `arm64` + `arm64e` 双切片，已 `strip -x`（仅保留全局符号），只链接系统库
 （UIKit / Foundation / libobjc），不依赖 libsubstrate，兼容 ElleKit 与 Cydia Substrate。

@@ -32,7 +32,7 @@ make package FINALPACKAGE=1
 
 mkdir -p "$OUT_DIR"
 rm -f "$OUT_DIR"/*.deb
-cp packages/*_iphoneos-arm.deb "$OUT_DIR/"
+cp packages/*_iphoneos-arm.deb "$OUT_DIR/屏蔽TG强制更新_${VERSION}_有根.deb"
 
 # rootless 包：安装到 /var/jb 前缀下，供 Dopamine / palera1n rootless 等越狱使用。
 ROOTLESS_DIR="$WORK_DIR/rootless"
@@ -53,7 +53,7 @@ Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit
 EOF
 dpkg-deb --root-owner-group -Zxz --build "$ROOTLESS_DIR" \
-   "$OUT_DIR/${PACKAGE}_${VERSION}_iphoneos-arm64.deb" >/dev/null
+   "$OUT_DIR/屏蔽TG强制更新_${VERSION}_无根.deb" >/dev/null
 
 echo "构建完成："
 ls -l "$OUT_DIR"
